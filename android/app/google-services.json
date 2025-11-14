@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "379410057101",
+    "project_id": "price-pulse-72406",
+    "storage_bucket": "price-pulse-72406.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:379410057101:android:13364997c3c56767fb1fc4",
+        "android_client_info": {
+          "package_name": "com.example.pricepulse_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEws-AaEou1_gcoK2U1JfkHHLQeCZ35uQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
